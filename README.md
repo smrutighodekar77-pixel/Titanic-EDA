@@ -105,6 +105,6 @@ Titanic-EDA/
 
 Smruti Ghodekar
 
-GitHub: https://github.com/YourGitHubUsername
+GitHub: https://github.com/smrutighodekar77-pixel
 
-LinkedIn: https://www.linkedin.com/in/YourLinkedInUsername"# Titanic-EDA" 
+LinkedIn: www.linkedin.com/in/smruti-ghodekar-08a672370 
